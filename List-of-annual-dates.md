@@ -1,20 +1,20 @@
 # January:
 ESA membership is due?
-Tweet about Callahan prize and advertise on Listserv
+Tweet about Callahan Prize and advertise on Listserv.
 
 # February:
-ESA abstracts are due
-Tweet about Callahan prize and advertise on Listserv
+ESA abstracts are due.
+Tweet about Callahan Prize and advertise on Listserv.
 
 # March:
-Award Callahan prize
+Award Callahan prize.
 
 # June: 
-Start a proposal for an Ignite session or Symposium for ESA meeting and start recruiting speakers
+Start a proposal for an Ignite session or Symposium for ESA meeting and start recruiting speakers.
 
 # August: 
-At ESA meeting, recruit speakers for our Ignite session/Symposium for next year
-Submit proposal for Ignite session/Symposium for ESA meeting
+At ESA meeting, recruit speakers for our Ignite session/Symposium for next year.
+Submit proposal for Ignite session/Symposium for ESA meeting.
 
 # October:
-Start membership drive as ESA asks for membership renewals around now
+Start membership drive as ESA asks for membership renewals around now.
