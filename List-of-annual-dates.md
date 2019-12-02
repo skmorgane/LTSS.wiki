@@ -7,7 +7,7 @@ ESA abstracts are due.
 Tweet about Callahan Prize and advertise on Listserv.
 
 # March:
-Award Callahan prize.
+Award Callahan prize and send the funds to the student.
 
 # June: 
 Start a proposal for an Ignite session or Symposium for ESA meeting and start recruiting speakers.
