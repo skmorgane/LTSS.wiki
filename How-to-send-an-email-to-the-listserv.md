@@ -1,0 +1,1 @@
+Go to community.esa.org and log in. Then click groups > my groups > Long-term studies section On the left hand side there should be a little box titled “Post to the group”. You can post via email or through their web form.
