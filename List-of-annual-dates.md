@@ -8,6 +8,7 @@ Tweet about Callahan Prize and advertise on Listserv.
 
 # March:
 Award Callahan prize and send the funds to the student.
+Send out an email to the section and also tweet about Callahan prize. Form should be live by now so we can link to it (form is on the ESA page).
 
 # June: 
 Start a proposal for an Ignite session or Symposium for ESA meeting and start recruiting speakers.
