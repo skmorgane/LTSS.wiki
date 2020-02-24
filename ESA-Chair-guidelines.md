@@ -1,1 +1,1 @@
-This document contains the information about how sections work and how to log into and change the website.
+This [document](https://github.com/skmorgane/LTSS/blob/master/Chair-Guidelines-2019-MB-update-1.pdf) contains the information about how sections work and how to log into and change the website (www.esa.org/ltss).
