@@ -1,0 +1,1 @@
+This document contains the information about how sections work and how to log into and change the website.
